@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "31b982be0ac7721bbc79ebfa5b3abdc83c7381d58f2af863bce3cc1e52b3ecc1",
+  "bench": "binning",
+  "provenance": {
+    "backend": "opencode",
+    "cli_version": "opencode v2.5.1",
+    "context": "none",
+    "development_id": "20261221T012641013124_binning_opencode_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "99b79bf6046afe461b8d59a0c5f809017eb158437a61954b8ebd3c2b1afcb88d",
+    "mode": "agent",
+    "model": "local/glimmer_1_5",
+    "prompt_sha256": "81df5036cc762a92dc9c7fb9637ae83a7e6f5b52ff89ee3956d96a7eb8400188",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "TideBin"
+}
